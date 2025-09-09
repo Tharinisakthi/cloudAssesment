@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Call Center Job Vacancy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef2f3;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      color: #333;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #0078D7;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="./Call-Center-Management.webp" alt="Call Center Job">
+    <h1>Join Our Call Center Team!</h1>
+    <p>We are looking for enthusiastic and customer-focused individuals to join our call center in Tiruchirappalli. If you enjoy helping people and have great communication skills, we want to hear from you!</p>
+    <ul>
+      <li><strong>Position:</strong> Customer Service Representative</li>
+      <li><strong>Location:</strong> Tiruchirappalli, Tamil Nadu</li>
+      <li><strong>Salary:</strong> ₹15,000 – ₹25,000/month</li>
+      <li><strong>Experience:</strong> 0–2 years</li>
+      <li><strong>Shift:</strong> Day/Night shifts available</li>
+    </ul>
+
+    <h2>Apply Now</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="experience">Experience Level:</label>
+      <select id="experience" name="experience">
+        <option value="0">Fresher</option>
+        <option value="1">1 Year</option>
+        <option value="2">2+ Years</option>
+      </select>
+
+      <label for="message">Why should we hire you?</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</body>
+</html>
